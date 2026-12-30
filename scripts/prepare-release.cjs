@@ -11,8 +11,9 @@ const { installers, ios } = release;
 const hostedArtifacts = [...installers, ...(release.archives || [])];
 const publicFiles = [
   'index.html', 'services.html', 'projects.html', 'downloads.html', 'about.html', 'contact.html',
-  'css/styles.css', 'assets/apple-touch-icon.png', 'assets/favicon.ico',
-  'assets/nai-logo-transparent.png', 'assets/nai-social-preview-1200x630.png', 'assets/wake-dawn.svg',
+  'css/styles.css', 'favicon.ico', 'apple-touch-icon.png',
+  'assets/nai-touch-icon.png', 'assets/nai-favicon.ico',
+  'assets/nai-logo.png', 'assets/nai-social-card.png', 'assets/wake-dawn.svg',
   ...hostedArtifacts.map(item => item.file),
 ].sort();
 const hash = data => crypto.createHash('sha256').update(data).digest('hex');

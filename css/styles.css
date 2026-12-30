@@ -117,6 +117,14 @@ ol {
   letter-spacing: -0.04em;
 }
 
+.brand-logo {
+  display: block;
+  width: 72px;
+  height: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 .brand-name {
   white-space: nowrap;
 }

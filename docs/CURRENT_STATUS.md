@@ -1,5 +1,9 @@
 # Current status
 
+## 30 December 2026 — NAI branding
+
+Branding-only release based on 2a62114. All six production pages use the approved charcoal/navy NAI header, browser icon, Apple touch icon and social preview. The root icon paths are also included. The local build verifies 21 public files including the seven unchanged Wake downloads. No pending copy, product directory or installer changes are included.
+
 ## 3 November 2026 — detailed Wake guide publication approved
 
 Josh explicitly says “Yes you can publish” in Wake thread 01a19ed5-af85-7b51-a9e2-5a499af98283 after the prepared guide preview. This authorizes this guide/CSS publication and necessary website Git commit/main push through GitHub → Vercel. Canonical Wake ADR-047 / BUG-028/029/030. Publish from production baseline baf80e1 in an isolated checkout, preserving newer unapproved installer preparation in the original checkout. Windows 0.4.5, local Android 1.5.3/code 8, iPhone build 15 and all archives remain unchanged. Current guide includes Fast Startup versus BIOS Fast Boot, Windows sign-in options and unconfirmed command outcomes. Dan’s Ethernet Sleep → Wake works; shutdown Wake remains unresolved. No native build, credential/settings change or real power action. Require matching commit/READY domains, live page/mobile guide and binary-manifest continuity after push. See WAKE_SETUP_PUBLICATION.md.
